@@ -4,7 +4,7 @@ const SITE = {
   name: 'Saathi Desk',            // working name
   city: 'Bangalore',
   price: '₹2,999',                // small business owners
-  pricePro: '₹7,999',             // freelancers and computer shops
+  pricePro: '₹7,999',             // freelancers
   whatsapp: '',                   // country code + number, digits only, e.g. 91XXXXXXXXXX
   founder: 'Our founder',
   founderBio: 'Designs the course and leads the classes.',
