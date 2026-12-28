@@ -28,6 +28,7 @@ async function copyText(text, button) {
     if (h.startsWith('for-')) h = 'demo';      // #for-bakery opens the demo for that trade
     if (h === 'main') return;
     if (views.some(v => v.id === h) || !h) current = h || 'home';
+    if (h === 'contact' && current === 'freelancers') current = 'home';
     views.forEach(v => { v.hidden = v.id !== current; });
     $('contact').hidden = current === 'freelancers';   // the booking form is for shop owners
     document.querySelectorAll('nav a').forEach(a => {
