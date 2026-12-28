@@ -28,9 +28,7 @@ async function copyText(text, button) {
     if (h.startsWith('for-')) h = 'demo';      // #for-bakery opens the demo for that trade
     if (h === 'main') return;
     if (views.some(v => v.id === h) || !h) current = h || 'home';
-    if (h === 'contact' && current === 'freelancers') current = 'home';
     views.forEach(v => { v.hidden = v.id !== current; });
-    $('contact').hidden = current === 'freelancers';   // the booking form is for shop owners
     document.querySelectorAll('nav a').forEach(a => {
       if (a.hash === '#' + current) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -41,13 +39,13 @@ async function copyText(text, button) {
   addEventListener('hashchange', () => show(false));
   show(true);
 
-  // What to set up first
+  // Which session matters most
   const first = () => {
     const [a, b, c] = ['q1', 'q2', 'q3'].map(i => $(i).checked);
-    $('level').textContent = !a ? 'Start with your price and timings sheet. Every reply depends on it.'
-      : !b ? 'Start with enquiry replies. Your information is ready, so this is the quickest win.'
-      : !c ? 'Start with payment reminders. That’s where you’ll gain most.'
-      : 'You may only need customer updates. Tell us on the call, and we’ll say so if this isn’t worth it for you.';
+    $('level').textContent = !a ? 'Session 1 matters most for you. Every reply depends on that sheet.'
+      : !b ? 'Session 2 is your quickest win. Your information is already in order.'
+      : !c ? 'Session 3 is where you’ll gain most.'
+      : 'You already do most of this well. Try the demo first, because you may not need the course.';
   };
   $('checks').addEventListener('change', first);
   first();
@@ -55,7 +53,7 @@ async function copyText(text, button) {
   // Contact: writes a message, never stores or sends it
   $('form').addEventListener('submit', e => {
     e.preventDefault();
-    const text = `Hello, I'm ${$('c-name').value.trim()} from ${$('c-biz').value.trim()}. I'd like a 15-minute call. What takes most of my time: ${$('c-help').value.toLowerCase()}.`;
+    const text = `Hello, I'm ${$('c-name').value.trim()}, a ${$('c-role').value} (${$('c-biz').value.trim()}). Please tell me about the next class.`;
     const out = $('out');
     out.replaceChildren(el('p', 'msg', text));
     if (SITE.whatsapp) {

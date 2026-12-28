@@ -1,6 +1,6 @@
 # Saathi Desk
 
-Website and sales demo for a one-time service: we set up AI-written enquiry replies, payment reminders and customer updates for a small business, then train the owner to run them.
+Website and demo for live online classes. We teach shop owners, freelancers and computer shops to use AI for enquiry replies, payment reminders and customer updates. We don't offer setup services.
 
 Plain HTML, CSS and JavaScript. There is no build step.
 
@@ -22,7 +22,7 @@ Then open http://localhost:8000
 Send an owner the demo already set to their trade: `#for-boutique`, `#for-bakery`, `#for-salon`, `#for-repair`, `#for-tuition`, `#for-tiffin`, `#for-fitness`, `#for-photo`.
 Add a trade by adding an entry to `TRADES` in `js/demo.js`.
 
-The freelancer page is linked from the footer: `#freelancers`. Applications are closed; edit that section in `index.html` to open them.
+The page for freelancers and computer shops is `#freelancers`.
 
 ## Publish with GitHub Pages
 
@@ -35,4 +35,4 @@ Settings > Pages > Deploy from a branch > `main`, `/ (root)`.
 - Choose the final business name and check that it is free to use
 - Add the WhatsApp number in `js/config.js`
 - Have native speakers check the Hindi and Kannada messages
-- Confirm the price and refund terms
+- Confirm both prices, the refund terms and the certificate rules
