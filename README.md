@@ -1,6 +1,6 @@
 # Saathi Desk
 
-Website and sales demo for a two-week programme that helps small businesses use AI for enquiry replies, payment reminders and customer updates.
+Website and sales demo for a one-time service: we set up AI-written enquiry replies, payment reminders and customer updates for a small business, then train the owner to run them.
 
 Plain HTML, CSS and JavaScript. There is no build step.
 

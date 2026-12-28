@@ -6,7 +6,7 @@ const SITE = {
   price: '₹2,999',
   whatsapp: '',                   // country code + number, digits only, e.g. 91XXXXXXXXXX
   founder: 'Our founder',
-  founderBio: 'Runs the programme and designs the templates.',
+  founderBio: 'Designs the setups and leads the training.',
   local: 'Our Bangalore contact',
-  localBio: 'Your local point of contact for setup calls and support during the programme.'
+  localBio: 'Your local point of contact for setup calls and support.'
 };

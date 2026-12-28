@@ -39,18 +39,16 @@ async function copyText(text, button) {
   addEventListener('hashchange', () => show(false));
   show(true);
 
-  // Starting level
-  const level = () => {
+  // What to set up first
+  const first = () => {
     const [a, b, c] = ['q1', 'q2', 'q3'].map(i => $(i).checked);
-    const l = !a ? 1 : !b ? 2 : 3;
-    $('level').textContent = !a ? 'Start at Level 1. We’ll get your information in order first.'
-      : !b ? 'Start at Level 2. Your information is ready, so we go straight to enquiry replies.'
-      : !c ? 'Start at Level 3. Payment collection is where you’ll gain most.'
-      : 'You may only need Level 3, session 4. Tell us on the call, and we’ll say so if the programme isn’t worth it for you.';
-    document.querySelectorAll('#sessions article').forEach(n => n.classList.toggle('done', +n.dataset.l < l));
+    $('level').textContent = !a ? 'Start with your price and timings sheet. Every reply depends on it.'
+      : !b ? 'Start with enquiry replies. Your information is ready, so this is the quickest win.'
+      : !c ? 'Start with payment reminders. That’s where you’ll gain most.'
+      : 'You may only need customer updates. Tell us on the call, and we’ll say so if this isn’t worth it for you.';
   };
-  $('checks').addEventListener('change', level);
-  level();
+  $('checks').addEventListener('change', first);
+  first();
 
   // Contact: writes a message, never stores or sends it
   $('form').addEventListener('submit', e => {

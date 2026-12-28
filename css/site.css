@@ -97,3 +97,5 @@ footer p{margin:0;font-size:15px}
 .preview{max-width:none;margin:0;padding:8px max(5vw,16px);background:var(--blue);color:#fff;font-size:15px;text-align:center}
 .closed{font-weight:600;font-size:19px;align-self:center}
 [hidden]{display:none!important}
+.pick,.refund{padding-top:0}
+@media(max-width:380px){nav a{font-size:16px}}
