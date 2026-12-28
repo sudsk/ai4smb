@@ -1,6 +1,6 @@
 # Saathi Desk
 
-Website and demo for live online classes. We teach shop owners, freelancers and computer shops to use AI for enquiry replies, payment reminders and customer updates. We don't offer setup services.
+Website and demo for live online classes. We teach small business owners, freelancers and computer shops to use AI for enquiry replies, payment reminders and customer updates. We don't offer setup services.
 
 Plain HTML, CSS and JavaScript. There is no build step.
 
