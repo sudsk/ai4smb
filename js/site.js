@@ -38,6 +38,7 @@ async function copyText(text, button) {
   };
   addEventListener('hashchange', () => show(false));
   show(true);
+  addEventListener('load', () => setTimeout(() => show(false)));   // undo the browser's own jump to the hash
 
   // Which session matters most
   const first = () => {
