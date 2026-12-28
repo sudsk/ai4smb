@@ -22,6 +22,8 @@ Then open http://localhost:8000
 Send an owner the demo already set to their trade: `#for-boutique`, `#for-bakery`, `#for-salon`, `#for-repair`, `#for-tuition`, `#for-tiffin`, `#for-fitness`, `#for-photo`.
 Add a trade by adding an entry to `TRADES` in `js/demo.js`.
 
+The freelancer page is linked from the footer: `#freelancers`. Applications are closed; edit that section in `index.html` to open them.
+
 ## Publish with GitHub Pages
 
 Settings > Pages > Deploy from a branch > `main`, `/ (root)`.

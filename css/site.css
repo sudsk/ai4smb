@@ -99,3 +99,4 @@ footer p{margin:0;font-size:15px}
 [hidden]{display:none!important}
 .pick,.refund{padding-top:0}
 @media(max-width:380px){nav a{font-size:16px}}
+footer a{display:inline-flex;min-height:44px;align-items:center}

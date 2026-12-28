@@ -29,6 +29,7 @@ async function copyText(text, button) {
     if (h === 'main') return;
     if (views.some(v => v.id === h) || !h) current = h || 'home';
     views.forEach(v => { v.hidden = v.id !== current; });
+    $('contact').hidden = current === 'freelancers';   // the booking form is for shop owners
     document.querySelectorAll('nav a').forEach(a => {
       if (a.hash === '#' + current) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
